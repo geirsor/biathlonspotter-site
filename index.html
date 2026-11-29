@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biathlon Spotter – Personvern og hjelp</title>
+<meta name="description" content="Personvernerklæring og hjelp for Biathlon Spotter, appen for treffbilder og skrumeldinger i skiskyting.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --hit: #30D158; --miss: #FF5A2D; --disc: #2B2B2B; --accent: #1B7F3B; --ink: #1c1c1e; --muted: #5f6368; --bg: #f2f2f7; --card: #ffffff; --line: #e3e3e8; }
+  @media (prefers-color-scheme: dark) { :root { --accent: #30D158; --ink: #f2f2f2; --muted: #a1a1a8; --bg: #000000; --card: #1c1c1e; --line: #2c2c2e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+  /* Toppen er blinken fra appen: svart flate, hvit ring, grønne treff og én bom. */
+  header { position: relative; overflow: hidden; background: #000; color: #fff; padding: 40px 0 36px; }
+  header .wrap { position: relative; display: flex; align-items: center; gap: 16px; }
+  header img { width: 64px; height: 64px; border-radius: 16px; border: 1px solid #333; }
+  header h1 { margin: 0; font-size: 1.8rem; }
+  header p { margin: 4px 0 0; color: #d0d0d5; }
+  .target { position: absolute; right: 24px; top: 50%; width: 190px; height: 190px; transform: translateY(-50%); }
+  @media (max-width: 700px) { .target { right: -95px; opacity: .5; } }
+  /* Den pulserende grønne kanten som viser aktivt renn i appen. */
+  header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--hit); box-shadow: 0 0 18px 4px var(--hit); animation: pulse 2.4s ease-in-out infinite alternate; }
+  @keyframes pulse { from { opacity: .3; } to { opacity: .85; } }
+  @media (prefers-reduced-motion: reduce) { header::after { animation: none; opacity: .6; } }
+
+  nav { margin: 20px auto 0; display: flex; gap: 12px; flex-wrap: wrap; }
+  nav a { color: var(--ink); background: var(--card); padding: 8px 14px; border-radius: 999px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); }
+  main { padding: 4px 0 48px; }
+  section { background: var(--card); border-radius: 20px; padding: 24px; margin: 20px 0; }
+  section h1 { font-size: 1.5rem; margin-top: 0; }
+  /* Overskriftene får en grønn treffmarkør foran seg. */
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; flex: none; width: 14px; height: 14px; border-radius: 50%; background: var(--hit); border: 2px solid var(--ink); }
+  h3 { font-size: 1rem; margin: 16px 0 4px; }
+  p, li { color: var(--ink); }
+  a { color: var(--accent); }
+  .note { border-left: 4px solid var(--miss); padding: 2px 0 2px 14px; margin: 16px 0; font-weight: 600; }
+  .updated { color: var(--muted); }
+  footer { color: var(--muted); font-size: .9rem; text-align: center; padding: 0 16px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <svg class="target" viewBox="0 0 300 300" aria-hidden="true">
+    <circle cx="150" cy="150" r="118" fill="#2B2B2B" stroke="#fff" stroke-width="6"/>
+    <g stroke="#fff" stroke-width="2.5" fill="#30D158">
+      <circle cx="104" cy="156" r="15"/><circle cx="135" cy="176" r="15"/>
+      <circle cx="100" cy="191" r="15"/><circle cx="140" cy="136" r="15"/>
+    </g>
+    <circle cx="250" cy="66" r="14" fill="#000" stroke="#FF5A2D" stroke-width="4"/>
+  </svg>
+  <div class="wrap">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Biathlon Spotter</h1>
+      <p>Treffbilde og skrumelding</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <nav>
+    <a href="#personvern">Personvernerklæring</a>
+    <a href="#hjelp">Hjelp</a>
+  </nav>
+  <section id="personvern">
+<h1>Personvernerklæring for Biathlon Spotter</h1>
+<p class="updated">Sist oppdatert: 29. november 2026</p>
+<p>Biathlon Spotter er en app for iPhone laget av Geir Sørbotten, for å registrere treffbilder i skiskyting og dele dem med støtteapparatet under renn. Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvor de ligger, og hvem som kan se dem.</p>
+<h2>Kort fortalt</h2>
+<ul>
+<li>Utvikleren av appen samler ikke inn opplysninger og har ikke tilgang til det du registrerer.</li>
+<li>Appen har ingen reklame, ingen sporing og ingen analyseverktøy.</li>
+<li>Det du registrerer, ligger på telefonen din. Starter du eller blir du med i et renn, ligger rennets innhold i tillegg i iCloud hos den som startet rennet, og er synlig for alle som har lenken til rennet.</li>
+</ul>
+<h2>Hva appen lagrer</h2>
+<h3>På telefonen din</h3>
+<ul>
+<li>Utøvere: navn og eventuell innstilling for millimeter pr. knepp.</li>
+<li>Serier: stilling, hvor skuddene traff, tidspunkt, skrumelding, eventuell fritekst og navnet på den som registrerte serien.</li>
+<li>Innstillinger, blant annet visningsnavnet du har valgt.</li>
+</ul>
+<p>Dette forlater ikke telefonen med mindre du selv deler det, og det synkroniseres ikke til iCloud.</p>
+<h3>I et renn</h3>
+<p>Når du starter eller blir med i et renn, deles dette med de andre deltakerne:</p>
+<ul>
+<li>Rennets navn og visningsnavnet til den som startet det.</li>
+<li>Navnene på utøverne i rennet, og hvem som la dem til.</li>
+<li>Seriene som sendes til rennet, med avsenderens visningsnavn.</li>
+</ul>
+<p>Rennets innhold lagres i Apples iCloud (CloudKit), i den private iCloud-lagringen til den som startet rennet. Den som åpner en invitasjon, får også se navnet på iCloud-kontoen til den som startet rennet, slik Apple viser det ved deling.</p>
+<p class="note">Alle som har lenken eller QR-koden til et renn, kan se og legge til innhold i det. Del derfor lenken bare med dem som skal være med.</p>
+<h2>Barn og utøvernavn</h2>
+<p>Mange utøvere er barn. Appen ber ikke om og trenger ikke annet enn et navn for å skille utøverne fra hverandre. Vi anbefaler å bruke bare fornavn eller kallenavn, særlig i renn som deles med flere. Ikke skriv helseopplysninger eller andre følsomme opplysninger i fritekstfeltet.</p>
+<p>Den som legger inn utøvere og deler et renn, er selv ansvarlig for at det er greit for utøverne og, for barn, for foresatte.</p>
+<h2>Varsler</h2>
+<p>Hvis du tillater varsler, får du beskjed når det kommer en ny serie i rennet. Varslene sendes gjennom Apples varslingstjeneste. Teksten i varselet hentes fra rennet av appen på telefonen din.</p>
+<h2>Deling som bilde</h2>
+<p>Du kan dele et treffbilde som et vanlig bilde gjennom delingsarket i iOS. Da bestemmer du selv hvem som får det, og bildet behandles videre av den appen eller tjenesten du velger.</p>
+<h2>Hvem som behandler opplysningene</h2>
+<p>Apple lagrer rennets innhold og leverer varslene, som leverandør av iCloud og varslingstjenesten. Apples behandling følger <a href="https://www.apple.com/legal/privacy/no/">Apples personvernerklæring</a>. Ingen andre tredjeparter mottar opplysninger fra appen.</p>
+<h2>Lagringstid og sletting</h2>
+<ul>
+<li><strong>På telefonen:</strong> til du sletter serien, utøveren eller appen. Sletter du en utøver, slettes også utøverens serier.</li>
+<li><strong>I et renn:</strong> til den som startet rennet, velger «Avslutt delingen for alle». Da slettes rennets innhold fra iCloud. Avsenderen kan også slette en enkelt serie for alle.</li>
+<li><strong>Når du forlater et renn:</strong> rennets innhold fjernes fra telefonen din, unntatt serier du har valgt å lagre lokalt.</li>
+</ul>
+<p>Serier som andre deltakere har lagret på sin egen telefon, ligger hos dem til de selv sletter dem.</p>
+<h2>Dine rettigheter</h2>
+<p>Fordi utvikleren ikke har tilgang til opplysningene, kan vi ikke hente ut, rette eller slette dem for deg. Du gjør det selv i appen, slik det er beskrevet over. Gjelder det innhold i et renn du ikke startet selv, må du be den som startet rennet om å slette det.</p>
+<p>Du kan klage til <a href="https://www.datatilsynet.no">Datatilsynet</a> hvis du mener opplysninger om deg behandles i strid med regelverket.</p>
+<h2>Endringer</h2>
+<p>Endres appen slik at denne erklæringen ikke lenger stemmer, oppdateres erklæringen og datoen øverst.</p>
+<h2>Kontakt</h2>
+<p>Spørsmål om personvern i Biathlon Spotter kan sendes til <a href="mailto:geir@gsit.no">geir@gsit.no</a>.</p>
+  </section>
+  <section id="hjelp">
+    <h1>Hjelp</h1>
+    <p>Spørsmål, problemer eller idéer? Send en e-post til <a href="mailto:geir@gsit.no">geir@gsit.no</a>. Nevn gjerne iPhone-modell og iOS-versjon hvis du melder om et problem.</p>
+    <h2>Ofte spurt</h2>
+    <p><strong>Hvorfor får jeg ikke startet eller blitt med i et renn?</strong> Renn bruker iCloud. Sjekk at du er logget inn med en Apple-konto under Innstillinger på telefonen, og at du har nett.</p>
+    <p><strong>Hvorfor kommer det ikke varsler?</strong> Sjekk at varsler er tillatt under Innstillinger → Varsler → Biathlon Spotter, og at «Ikke forstyrr» eller en annen fokusmodus ikke er slått på.</p>
+    <p><strong>Hva skjer med serier jeg sender uten dekning?</strong> De lagres på telefonen og sendes av seg selv når nettet er tilbake.</p>
+    <p><strong>Hvordan sletter jeg dataene mine?</strong> Slett serien eller utøveren i appen, eller slett appen. Innhold i et renn slettes når den som startet rennet, velger «Avslutt delingen for alle».</p>
+  </section>
+</main>
+<footer>Biathlon Spotter · Geir Sørbotten</footer>
+</body>
+</html>
